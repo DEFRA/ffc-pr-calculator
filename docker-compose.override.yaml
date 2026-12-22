@@ -8,7 +8,7 @@ services:
     image: ffc-pr-calculator-development
     container_name: ffc-pr-calculator-development
     ports:
-      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3077:3077"
     volumes:
       - ./app:/home/node/app
       - ./package.json:/home/node/package.json:ro
