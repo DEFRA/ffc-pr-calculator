@@ -12,6 +12,8 @@ services:
   zap-baseline-scan:
     image: ghcr.io/zaproxy/zaproxy:stable  # Updated from defunct softwaresecurityproject/zap-bare:2.14.0
     command: zap.sh -cmd -quickurl http://ffc-pr-calculator:${PORT:-3000} -configfile wrk/config/zap.conf -quickout wrk/test-output/zap-report.html
+    security_opt:
+      - no-new-privileges:true
     depends_on:
       - ffc-pr-calculator
     volumes:
