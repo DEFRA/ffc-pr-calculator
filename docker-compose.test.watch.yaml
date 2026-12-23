@@ -3,5 +3,5 @@ services:
     command: >
       sh -c "npm run test:watch"
     volumes:
-      - ./.git:/home/node/.git
+      - ./.git:/home/node/.git:ro
       - ./app:/home/node/app

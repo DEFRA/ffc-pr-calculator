@@ -1,3 +1,0 @@
-services:
-  ffc-pr-calculator:
-    command: npm run start:debug
